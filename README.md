@@ -10,6 +10,9 @@ This project demonstrates a modern data engineering pipeline using **dbt (data b
 
 The pipeline follows a **ELT (Extract, Load, Transform)** pattern, where raw data is loaded into the warehouse and then transformed using dbt models.
 
+### 📚 Resources
+-   [**Project Presentation Slides**](https://docs.google.com/presentation/d/1ZFU-bPVnF7n1-5h9wWws5_FUHpGnM7ev0CS42IGwMwM/edit?slide=id.g1596c9e71e9_0_787#slide=id.g1596c9e71e9_0_787) - Detailed walkthrough of the project.
+
 ## 🏗️ Architecture
 
 The project is structured into three main layers:
@@ -40,6 +43,9 @@ The project is structured into three main layers:
 | `src_hosts` | Source | Raw host data. |
 
 ## 🚀 Getting Started
+
+### Quick Setup
+For a guided setup experience, use our **[Streamlit Setup App](https://udemy-dbt-setup.streamlit.app/)**.
 
 ### Prerequisites
 
