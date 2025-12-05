@@ -1,3 +1,8 @@
+{{
+    config(
+        materialized='view'
+    )
+}}
 WITH SRC_HOSTS AS (
     SELECT * FROM {{ref("src_hosts")}}
 )
